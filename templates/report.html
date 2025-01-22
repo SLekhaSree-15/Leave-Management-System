@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Leave Report</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Leave Application Report</h1>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <ul>
+                {% for category, message in messages %}
+                    <li class="{{ category }}">{{ message }}</li>
+                {% endfor %}
+                </ul>
+            {% endif %}
+        {% endwith %}
+
+        <h2>Application Result for {{ employee_name }}</h2>
+        <p><strong>Leave Reason:</strong> {{ leave_reason }}</p>
+        <p><strong>Leave Days Requested:</strong> {{ leave_days }}</p>
+
+        {% if leave_status == 'Granted' %}
+            <p class="success"><strong>Leave Status:</strong> {{ leave_status }}</p>
+            <p>{{ approval_reason }}</p>
+        {% else %}
+            <p class="error"><strong>Leave Status:</strong> {{ leave_status }}</p>
+            <p>{{ denial_reason }}</p>
+        {% endif %}
+
+        <a href="{{ url_for('index') }}">Back to Apply for Leave</a>
+    </div>
+</body>
+</html>

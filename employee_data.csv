@@ -1,0 +1,51 @@
+EMPLOYEE_ID,FIRST_NAME,LAST_NAME,EMAIL,PHONE_NUMBER,HIRE_DATE,JOB_ID,SALARY,COMMISSION_PCT,MANAGER_ID,DEPARTMENT_ID,Unnamed: 11,no of leaves already taken,Unnamed: 13,Unnamed: 14,reason for leave,Leaves Taken,Leave Reasons
+198,lekha,sree,lekhsree145@gmail.com,8925129341,21-Jun-07,SH_CLERK,2600, - ,124,50,,3,,,family vacation,3,Vacation
+199,pradeepa,S,DGRANT,650.507.9844,13-Jan-08,SH_CLERK,2600, - ,124,50,,5,,,medical leave,3,Vacation
+200,shalini,R,JWHALEN,515.123.4444,17-Sep-03,AD_ASST,4400, - ,101,10,,6,,,personal,3,Vacation
+201,yasha,wini,MHARTSTE,515.123.5555,17-Feb-04,MK_MAN,13000, - ,100,20,,0,,,no leave taken,3,Vacation
+202,subi,nanda,PFAY,603.123.6666,17-Aug-05,MK_REP,6000, - ,201,20,,2,,,no proper reason,3,Vacation
+203,hemnath,kumar,SMAVRIS,515.123.7777,07-Jun-02,HR_REP,6500, - ,101,40,,5,,,function,3,Vacation
+204,arun,S,HBAER,515.123.8888,07-Jun-02,PR_REP,10000, - ,101,70,,9,,,family vacation,3,Vacation
+205,iniyan,P,SHIGGINS,515.123.8080,07-Jun-02,AC_MGR,12008, - ,101,110,,1,,,personal,3,Vacation
+206,arya,shetty,WGIETZ,515.123.8181,07-Jun-02,AC_ACCOUNT,8300, - ,205,110,,2,,,sick,3,Vacation
+100,sneha,hansdah,SKING,515.123.4567,17-Jun-03,AD_PRES,24000, - , - ,90,,0,,,no leave taken,3,Vacation
+101,sakshi,Kochhar,NKOCHHAR,515.123.4568,21-Sep-05,AD_VP,17000, - ,100,90,,3,,,family vacation,3,Vacation
+102,hannah,ben,LDEHAAN,515.123.4569,13-Jan-01,AD_VP,17000, - ,100,90,,7,,,personal trip,3,Vacation
+103,ezhilan,P,AHUNOLD,590.423.4567,03-Jan-06,IT_PROG,9000, - ,102,60,,0,,,no leave taken,3,Vacation
+104,nanda,kishore,BERNST,590.423.4568,21-May-07,IT_PROG,6000, - ,103,60,,1,,,fever,3,Vacation
+105,jayanth,Austin,DAUSTIN,590.423.4569,25-Jun-05,IT_PROG,4800, - ,103,60,,3,,,no proper reason,3,Vacation
+106,ganesh,Pataballa,VPATABAL,590.423.4560,05-Feb-06,IT_PROG,4800, - ,103,60,,2,,,native ,3,Vacation
+107,vishal,Lorentz,DLORENTZ,590.423.5567,07-Feb-07,IT_PROG,4200, - ,103,60,,5,,,friends trip,3,Vacation
+108,abinaya,Greenberg,NGREENBE,515.124.4569,17-Aug-02,FI_MGR,12008, - ,101,100,,8,,,personal isuue,3,Vacation
+109,sabu,Faviet,DFAVIET,515.124.4169,16-Aug-02,FI_ACCOUNT,9000, - ,108,100,,0,,,no leave taken,3,Vacation
+110,vishwa,Chen,JCHEN,515.124.4269,28-Sep-05,FI_ACCOUNT,8200, - ,108,100,,0,,,no leave taken,3,Vacation
+111,dikshith,Sciarra,ISCIARRA,515.124.4369,30-Sep-05,FI_ACCOUNT,7700, - ,108,100,,5,,,bank ,3,Vacation
+112,barani,Urman,JMURMAN,515.124.4469,07-Mar-06,FI_ACCOUNT,7800, - ,108,100,,7,,,passport work,3,Vacation
+113,jeevan,Popp,LPOPP,515.124.4567,07-Dec-07,FI_ACCOUNT,6900, - ,108,100,,3,,,medical leave,3,Vacation
+114,sujitha,Raphaely,DRAPHEAL,515.127.4561,07-Dec-02,PU_MAN,11000, - ,100,30,,9,,,family trip,3,Vacation
+115,pearlin,Khoo,AKHOO,515.127.4562,18-May-03,PU_CLERK,3100, - ,114,30,,1,,,sick,3,Vacation
+116,sania,Baida,SBAIDA,515.127.4563,24-Dec-05,PU_CLERK,2900, - ,114,30,,0,,,no leave taken,3,Vacation
+117,sonam,Tobias,STOBIAS,515.127.4564,24-Jul-05,PU_CLERK,2800, - ,114,30,,2,,,no proper reason,3,Vacation
+118,upasana,Himuro,GHIMURO,515.127.4565,15-Nov-06,PU_CLERK,2600, - ,114,30,,3,,,family function,3,Vacation
+119,shakthi,Colmenares,KCOLMENA,515.127.4566,10-Aug-07,PU_CLERK,2500, - ,114,30,,5,,,solo trip,3,Vacation
+120,jayashree,Weiss,MWEISS,650.123.1234,18-Jul-04,ST_MAN,8000, - ,100,50,,7,,,native ,3,Vacation
+121,udenlama,Fripp,AFRIPP,650.123.2234,10-Apr-05,ST_MAN,8200, - ,100,50,,0,,,no leave taken,3,Vacation
+122,anushka,Kaufling,PKAUFLIN,650.123.3234,01-May-03,ST_MAN,7900, - ,100,50,,0,,,no leave taken,3,Vacation
+123,madesh,Vollman,SVOLLMAN,650.123.4234,10-Oct-05,ST_MAN,6500, - ,100,50,,4,,,passport work,3,Vacation
+124,kokil,Mourgos,KMOURGOS,650.123.5234,16-Nov-07,ST_MAN,5800, - ,100,50,,2,,,loan problem,3,Vacation
+125,sri bharath,Nayer,JNAYER,650.124.1214,16-Jul-05,ST_CLERK,3200, - ,120,50,,5,,,medical leave,3,Vacation
+126,kritheck,Mikkilineni,IMIKKILI,650.124.1224,28-Sep-06,ST_CLERK,2700, - ,120,50,,1,,,sick,3,Vacation
+127,guru,Landry,JLANDRY,650.124.1334,14-Jan-07,ST_CLERK,2400, - ,120,50,,3,,,family vacation,3,Vacation
+128,adhitya,Markle,SMARKLE,650.124.1434,08-Mar-08,ST_CLERK,2200, - ,120,50,,1,,,fever,3,Vacation
+129,ashish,Bissot,LBISSOT,650.124.5234,20-Aug-05,ST_CLERK,3300, - ,121,50,,0,,,no leave taken,3,Vacation
+130,naman,Atkinson,MATKINSO,650.124.6234,30-Oct-05,ST_CLERK,2800, - ,121,50,,4,,,bank ,3,Vacation
+131,dharini,Marlow,JAMRLOW,650.124.7234,16-Feb-05,ST_CLERK,2500, - ,121,50,,2,,,fever,3,Vacation
+132,simran,Olson,TJOLSON,650.124.8234,10-Apr-07,ST_CLERK,2100, - ,121,50,,0,,,no leave taken,3,Vacation
+133,sri varshini,Mallin,JMALLIN,650.127.1934,14-Jun-04,ST_CLERK,3300, - ,122,50,,1,,,sick,3,Vacation
+134,diksha,Rogers,MROGERS,650.127.1834,26-Aug-06,ST_CLERK,2900, - ,122,50,,6,,,family function,3,Vacation
+135,pyush,Gee,KGEE,650.127.1734,12-Dec-07,ST_CLERK,2400, - ,122,50,,3,,,vacation,3,Vacation
+136,mani,Philtanker,HPHILTAN,650.127.1634,06-Feb-08,ST_CLERK,2200, - ,122,50,,0,,,no leave taken,3,Vacation
+137,gatha,Ladwig,RLADWIG,650.121.1234,14-Jul-03,ST_CLERK,3600, - ,123,50,,4,,,loan issue,3,Vacation
+138,amisha,Stiles,SSTILES,650.121.2034,26-Oct-05,ST_CLERK,3200, - ,123,50,,2,,,no proper reason,3,Vacation
+139,keerthana,Seo,JSEO,650.121.2019,12-Feb-06,ST_CLERK,2700, - ,123,50,,5,,,medical leave,3,Vacation
+140,logith,Patel,JPATEL,650.121.1834,06-Apr-06,ST_CLERK,2500, - ,123,50,,3,,,no proper reason,3,Vacation
